@@ -1,11 +1,11 @@
 # Module 2: Data Contracts & Reading Legacy Schemas
 
 ## Learning goals
-1. Reconstruct an ER/EER model (entities, attributes, keys, relationships, cardinalities) from an undocumented SQL schema.
-2. Identify integrity defects (missing foreign keys, orphan rows, redundant data, normalization violations) with queries, not intuition.
-3. Distinguish an entity, a relationship and an attribute, and a surrogate key from a natural key, and justify the choice.
-4. Express a schema as a code-first data contract (Pydantic / SQLAlchemy) that an application can enforce.
-5. Write the requirements the schema forgot: the business rules nobody encoded.
+1. Reconstruct an ER/EER model (entities, attributes, keys, relationships, cardinalities) from an undocumented SQL schema. → 📎 [Task 1: ER model](er-audit.md#2-reconstructed-er-diagram), [cardinalities](er-audit.md#3-cardinalities-proved-with-counts)
+2. Identify integrity defects (missing foreign keys, orphan rows, redundant data, normalization violations) with queries, not intuition. → 📎 [Task 2: the 5 defects](er-audit.md#5-integrity-defects-proved-with-queries), [query results](audit-results.txt)
+3. Distinguish an entity, a relationship and an attribute, and a surrogate key from a natural key, and justify the choice. → 📎 [Task B: sketches](study-log.md#6-task-b-from-words-to-sketch), [keys](er-audit.md#1-entities-attributes-and-intended-keys)
+4. Express a schema as a code-first data contract (Pydantic / SQLAlchemy) that an application can enforce. → 📎 [Task 3: contract.py](contract.py), [model vs database](#task-3-what-is-enforced-in-the-model-vs-in-the-database)
+5. Write the requirements the schema forgot: the business rules nobody encoded. → 📎 [Business rules](#requirements-the-schema-forgot-business-rules)
 
 ## Studio lab: auditing the legacy maintenance schema
 - Setup (rebuilds legacy.db): [setup_legacy.sh](setup_legacy.sh)

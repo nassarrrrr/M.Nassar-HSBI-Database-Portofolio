@@ -1,11 +1,11 @@
 # Module 6a: The Analytical Engine (DuckDB)
 
 ## Learning goals
-1. Move a table out of SQLite into Parquet reproducibly, from a script.
-2. Run the same aggregate in SQLite and DuckDB and report the difference honestly (interleaved runs, median).
-3. Read `EXPLAIN ANALYZE` and name the operator and row count that dominate.
-4. State, with a number, where DuckDB is the wrong engine.
-5. Recommend what moves to the analytical copy and how that copy stays fresh.
+1. Move a table out of SQLite into Parquet reproducibly, from a script. → 📎 [Rounds 1–2](#rounds-1-and-2-build-and-convert), [to_parquet.py](to_parquet.py)
+2. Run the same aggregate in SQLite and DuckDB and report the difference honestly (interleaved runs, median). → 📎 [Round 3: the race](#round-3-the-race), [race.py](race.py)
+3. Read `EXPLAIN ANALYZE` and name the operator and row count that dominate. → 📎 [Round 4: the plans](#round-4-the-plans), [plan.py](plan.py)
+4. State, with a number, where DuckDB is the wrong engine. → 📎 [Round 5: the boundary](#round-5-the-boundary), [boundary.py](boundary.py)
+5. Recommend what moves to the analytical copy and how that copy stays fresh. → 📎 [Round 6: memo](duckdb-notes.md#round-6-memo-to-lea-winter-and-yasmin-kaya), [refresh.py](refresh.py)
 
 ## Files
 | Script | Round | What it does |
