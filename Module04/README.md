@@ -1,11 +1,11 @@
 # Module 4: Data Integrity, Constraints & Edge Triggers
 
 ## Learning goals
-1. Create tables with the full constraint toolkit: `NOT NULL`, `UNIQUE`, `CHECK`, `PRIMARY KEY`, `FOREIGN KEY`, and `STRICT` typing.
-2. Use **generated columns** to derive values at the engine instead of in application code.
-3. Write **triggers** that enforce domain rules and maintain audit/rollup tables automatically.
-4. Use **DML** correctly, including `UPSERT` (`ON CONFLICT`) for idempotent edge ingestion.
-5. Reason about **access control (DCL)**: who may read or write, and how that maps from server `GRANT`s to an embedded, local-first world.
+1. Create tables with the full constraint toolkit: `NOT NULL`, `UNIQUE`, `CHECK`, `PRIMARY KEY`, `FOREIGN KEY`, and `STRICT` typing. → [Task 1: rejected inserts](#task-1-proving-the-constraints-work), [Task A](integrity-notes.md#3-task-a-the-acceptance-test)
+2. Use **generated columns** to derive values at the engine instead of in application code. → [Task 1: energy_j](#task-1-proving-the-constraints-work), [setup.sql](setup.sql)
+3. Write **triggers** that enforce domain rules and maintain audit/rollup tables automatically. → [Task 3: alarm & audit triggers](#task-3-triggers-for-alarms-and-audit), [triggers.sql](triggers.sql)
+4. Use **DML** correctly, including `UPSERT` (`ON CONFLICT`) for idempotent edge ingestion. → [Task 2: UPSERT](#task-2-idempotent-ingestion-with-upsert), [ingest.py](ingest.py)
+5. Reason about **access control (DCL)**: who may read or write, and how that maps from server `GRANT`s to an embedded, local-first world. → [Task 4: access control](#task-4-access-control-without-a-server)
 
 ## Files
 - Schema with all constraints: [setup.sql](setup.sql)

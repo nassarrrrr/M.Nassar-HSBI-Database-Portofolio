@@ -2,12 +2,12 @@
 
 ## Learning goals
 
-- Explain how this class works: the CBL/PBL philosophy, the portfolio-based project work assessment, and the "moving bar" of a first-time course.
-- Set up my personal GitHub portfolio from the course template, with a clean first commit and a `.gitignore` that keeps databases and secrets out of Git.
-- Set up the entire toolchain reproducibly with uv (one fixed Python plus SQLite, DuckDB, Datasette and more) on Windows, macOS or Linux, and verify it.
-- Explain, with a measurement and not a slide, the difference between an embedded and a client/server database, and why most local apps should not run a server.
-- Load real rows into SQLite and query them from Python using bound parameters.
-- Take a first LLM-generated query, run it, and begin the habit that defines this course: verify before you trust.
+- Explain how this class works: the CBL/PBL philosophy, the portfolio-based project work assessment, and the "moving bar" of a first-time course. → [Personal profile & pod](#task-personal-profile), [Reflection 1](../Reflections/ref01.md)
+- Set up my personal GitHub portfolio from the course template, with a clean first commit and a `.gitignore` that keeps databases and secrets out of Git. → [.gitignore](../.gitignore), [portfolio front page](../README.md)
+- Set up the entire toolchain reproducibly with uv (one fixed Python plus SQLite, DuckDB, Datasette and more) on Windows, macOS or Linux, and verify it. → [uv check output](uv-check-output.txt), [pyproject.toml](../pyproject.toml)
+- Explain, with a measurement and not a slide, the difference between an embedded and a client/server database, and why most local apps should not run a server. → [Task 6: telemetry results (172,800 rows, 10 MB, <0.2 s)](telemetry-results.txt)
+- Load real rows into SQLite and query them from Python using bound parameters. → [Task 6: load_telemetry.py](load_telemetry.py)
+- Take a first LLM-generated query, run it, and begin the habit that defines this course: verify before you trust. → [Task 7: AI check](ai-check.md)
 
 **What I plan to explore:** how SQLite stores and queries a large amount of data on my own laptop.
 

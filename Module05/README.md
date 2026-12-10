@@ -1,11 +1,11 @@
 # Module 5: Normalization vs. Denormalization
 
 ## Learning goals
-1. Derive functional dependencies from a relation and identify candidate keys.
-2. Normalize a relation to 1NF, 2NF, and 3NF, explaining the anomaly each step removes.
-3. Denormalize deliberately to speed up a hot read path, and predict what it costs on writes and storage.
-4. Measure the trade-off: query latency, write cost, and database size, before and after.
-5. Decide, and defend, where a schema should sit on the normalization spectrum for a given workload.
+1. Derive functional dependencies from a relation and identify candidate keys. → [Round 1: FDs & candidate key](normalization-notes.md#round-1-functional-dependencies-the-five-row-extract)
+2. Normalize a relation to 1NF, 2NF, and 3NF, explaining the anomaly each step removes. → [Round 2: anomalies](normalization-notes.md#round-2-anomalies-raw-output-in-resultstxt), [Round 3: normal forms](normalization-notes.md#round-3-the-normal-forms-and-the-anomaly-each-removes)
+3. Denormalize deliberately to speed up a hot read path, and predict what it costs on writes and storage. → [Round 4: report table](#round-4-race-it), [report.sql](report.sql)
+4. Measure the trade-off: query latency, write cost, and database size, before and after. → [Round 5: benchmark table](#round-5-price-it)
+5. Decide, and defend, where a schema should sit on the normalization spectrum for a given workload. → [Round 6: memo](#round-6-recommendation-to-the-operations-lead)
 
 ## Files
 - Flat 200k-row table: [setup.sql](setup.sql)
