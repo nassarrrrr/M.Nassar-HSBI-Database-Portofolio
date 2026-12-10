@@ -1,0 +1,6 @@
+selectivity.sql on warehouse.db (built from setup.sql).
+These are counts, so they are the same on every computer, unlike the timings in results.txt.
+
+orders_total  orders_in_2025  percent_in_2025
+------------  --------------  ---------------
+60000         40575           67.6           

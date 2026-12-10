@@ -1,6 +1,4 @@
-# Reflection 1 in Module 1
-
-- # Reflection 1: Module 1
+# Reflection 1: Module 1 (Introduction & Local-First Foundations)
 
 ## Take-away: what do I want to remember?
 - A database can be a single file inside my program (SQLite). A server is only

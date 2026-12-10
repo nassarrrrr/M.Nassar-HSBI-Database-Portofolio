@@ -1,7 +1,7 @@
 [project]
 name = "databases-portfolio"
 version = "0.1.0"
-description = "Add your description here"
+description = "Portfolio for the HSBI Databases course (WS 2026/27): SQLite, DuckDB and polyglot persistence labs"
 readme = "README.md"
 authors = [
     { name = "nassarrrrr", email = "mhnassar006@gmail.com" }

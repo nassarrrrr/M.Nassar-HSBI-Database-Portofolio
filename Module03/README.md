@@ -9,8 +9,9 @@
 
 ## Files
 - Setup (builds `warehouse.db`): [setup.sql](setup.sql)
-- The whole lab in one run: [run_module3.py](run_module3.py). Run it from the repo root with `uv run python Module03/run_module3.py`
+- The whole lab in one run: [run_module3.py](run_module3.py). Run it from the repo root with `uv run python Module03/run_module3.py`. Task A also needs the Module 2 database, so run `sh Module02/setup_legacy.sh` first.
 - All raw output (plans, timings, injection demo): [results.txt](results.txt)
+- How many orders the 2025 date filter keeps: [selectivity.sql](selectivity.sql), output in [selectivity-results.txt](selectivity-results.txt)
 - The LLM's query: [llm_query.sql](llm_query.sql)
 - Injection drill: [injection_demo.py](injection_demo.py)
 - Study notes and curiosities: [sql-notes.md](sql-notes.md)
@@ -56,7 +57,7 @@ The single-day lookup is batched 200 times per run, because one run is below the
 
 **What this shows:**
 - **The index wins on the single-day lookup:** about 19× faster, and the plan changed from `SCAN o` to `SEARCH o USING INDEX`.
-- **The indexes made the dashboard about 5× slower.** The dashboard needs about two thirds of all orders (40,575 of 60,000 are in 2025). With `ix_orderline_order`, the planner switches to an index-driven join: one index lookup per order instead of one straight pass over `order_line`. An index changes the plan; it does not guarantee a speedup.
+- **The indexes made the dashboard about 5× slower.** The dashboard needs about two thirds of all orders (40,575 of 60,000 are in 2025, see [selectivity-results.txt](selectivity-results.txt)). With `ix_orderline_order`, the planner switches to an index-driven join: one index lookup per order instead of one straight pass over `order_line`. An index changes the plan; it does not guarantee a speedup.
 - **`ix_orders_ordered_on` alone does not change the dashboard plan.** A filter that keeps most rows is not selective enough to be worth an index.
 - **`ix_orderline_product` is useless *for this query*,** because `product` is reached through its primary key. But `SELECT COUNT(*) FROM order_line WHERE product_id = 42` uses it, even as a `COVERING INDEX`. So it is "useless for this query", not "useless".
 - **A function defeats the index:** `WHERE date(o.ordered_on) = '2026-02-14'` is a `SCAN o` again, even with the index.

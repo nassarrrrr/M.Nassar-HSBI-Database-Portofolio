@@ -1,6 +1,6 @@
 # SQL Island
 
-![SQL Island progress](sql-island-progress.png)
+![SQL Island progress](pictures/sql-island-progress.png)
 
 **1. What did I learn about databases and SQL?**
 A database stores information in tables, and SQL lets me ask questions about
