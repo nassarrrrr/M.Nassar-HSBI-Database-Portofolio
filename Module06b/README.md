@@ -1,11 +1,11 @@
 # Module 6b: Polyglot Persistence & the Decision
 
 ## Learning goals
-1. Store **semi-structured data (JSON)** in SQLite and query it with `json_extract`/`json_each` and an **expression index**. → 📎 [Bench 1: JSON](#bench-1-metadata-as-json), [json_bench.py](json_bench.py)
-2. Implement and evaluate a **key-value access pattern** against SQLite. → 📎 [Bench 2: sessions](#bench-2-session-state-50000-sessions), [kv_compare.py](kv_compare.py)
-3. Explain **ACID vs. BASE** and the **CAP theorem** in terms of the systems you actually ran. → 📎 [ACID, BASE, CAP](engine-notes.md#bench-3-the-server)
-4. Choose an engine per workload and **defend the choice with a measurement**. → 📎 [Bench 4: decision record](engine-notes.md#bench-4-engine-decision-record-for-kortmann)
-5. Say what changes, and what gets harder, when the same data lives on a **server**. → 📎 [Bench 3: the server](engine-notes.md#bench-3-the-server) (observations: not yet, done in class)
+1. Store **semi-structured data (JSON)** in SQLite and query it with `json_extract`/`json_each` and an **expression index**.
+2. Implement and evaluate a **key-value access pattern** against SQLite.
+3. Explain **ACID vs. BASE** and the **CAP theorem** in terms of the systems you actually ran.
+4. Choose an engine per workload and **defend the choice with a measurement**.
+5. Say what changes, and what gets harder, when the same data lives on a **server**.
 
 ## Files
 - Bench 1: [json_bench.py](json_bench.py)

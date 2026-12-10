@@ -1,11 +1,11 @@
 # Module 3: LLM-Assisted SQL & Query Profiling
 
 ## Learning goals
-1. Build complex DQL queries: joins, aggregation with `GROUP BY`/`HAVING`, subqueries, and window functions. → 📎 [Task 1: the dashboard query](#task-1-ask-the-llm-then-check-the-plan), [Task 4](#task-4-one-query-from-algebra-to-plan) (window functions: not yet, Task 5 stretcher)
-2. Read `EXPLAIN QUERY PLAN` as primary evidence: say what the engine will do, tell a `SCAN` from a `SEARCH`, and a table lookup from a covering index. → 📎 [Task A: plan safari](sql-notes.md#4-task-a-plan-safari-on-module02legacydb), [plan vocabulary](sql-notes.md#2-plan-vocabulary-my-one-line-definitions)
-3. Benchmark the effect of an index and explain when the planner ignores one. → 📎 [Task 2: index benchmark](#task-2-index-benchmark-median-of-3-runs)
-4. Generate a query with an LLM, then verify it: correctness, performance, and edge cases. → 📎 [Task 1: LLM query + check](#task-1-ask-the-llm-then-check-the-plan), [llm_query.sql](llm_query.sql)
-5. Prevent SQL injection with bound parameters and demonstrate why string concatenation is exploitable. → 📎 [Task 3: injection drill](#task-3-injection-drill), [injection_demo.py](injection_demo.py)
+1. Build complex DQL queries: joins, aggregation with `GROUP BY`/`HAVING`, subqueries, and window functions.
+2. Read `EXPLAIN QUERY PLAN` as primary evidence: say what the engine will do, tell a `SCAN` from a `SEARCH`, and a table lookup from a covering index.
+3. Benchmark the effect of an index and explain when the planner ignores one.
+4. Generate a query with an LLM, then verify it: correctness, performance, and edge cases.
+5. Prevent SQL injection with bound parameters and demonstrate why string concatenation is exploitable.
 
 ## Files
 - Setup (builds `warehouse.db`): [setup.sql](setup.sql)
